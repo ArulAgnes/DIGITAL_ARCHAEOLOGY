@@ -1,0 +1,214 @@
+﻿file_name,file_extension,naming_pattern,contains_version_indicator,contains_final_keyword,contains_date_indicator,contains_copy_indicator,capitalization_style,filename_length,naming_issues,full_file_path
+Curriculum Syllabus Autonomous Book  PG_26 08 2026 (1).pdf,.pdf,underscore+space+date+copy,false,false,true,true,mixed,58,copy_indicator;mixed_capitalization;repeated_whitespace,C:\ARULAGNES\RPW\Curriculum Syllabus Autonomous Book  PG_26 08 2026 (1).pdf
+Research_Process_Unit1_Part2 (1).pptx,.pptx,underscore+space+copy,false,false,false,true,mixed,37,copy_indicator;mixed_capitalization,C:\ARULAGNES\RPW\Research_Process_Unit1_Part2 (1).pptx
+Unit I — Introduction to Research (1).pdf,.pdf,space+copy,false,false,false,true,mixed,41,copy_indicator;mixed_capitalization,C:\ARULAGNES\RPW\Unit I — Introduction to Research (1).pdf
+dataset_card_HDB-MTBX6DFS_1788004953524.md,.md,underscore+hyphen,false,false,false,false,mixed,42,mixed_capitalization,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\reports\dataset_card_HDB-MTBX6DFS_1788004953524.md
+Multicore_Activities_5_6_DOCX_and_Code.zip,.zip,underscore,false,false,false,false,mixed,42,mixed_capitalization,C:\ARULAGNES\Multicore\Multicore_Activities_5_6_DOCX_and_Code.zip
+HelpCard.tsx,.tsx,plain,false,false,false,false,mixed,12,mixed_capitalization,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\components\workflow\HelpCard.tsx
+WorkflowStepper.tsx,.tsx,plain,false,false,false,false,mixed,19,mixed_capitalization,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\components\workflow\WorkflowStepper.tsx
+NextStepCard.tsx,.tsx,plain,false,false,false,false,mixed,16,mixed_capitalization,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\components\workflow\NextStepCard.tsx
+RM Book by Kothari.pdf,.pdf,space,false,false,false,false,mixed,22,mixed_capitalization,C:\ARULAGNES\RPW\RM Book by Kothari.pdf
+Curriculum Syllabus Autonomous Book  PG_26 08 2026.pdf,.pdf,underscore+space+date,false,false,true,false,title,54,repeated_whitespace,C:\ARULAGNES\RPW\Curriculum Syllabus Autonomous Book  PG_26 08 2026.pdf
+WhatsApp Image 2026-10-29 at 2.17.32 PM.jpeg,.jpeg,space+hyphen+date,false,false,true,false,mixed,44,mixed_capitalization,C:\ARULAGNES\RPW\WhatsApp Image 2026-10-29 at 2.17.32 PM.jpeg
+useWorkflowState.ts,.ts,plain,false,false,false,false,mixed,19,mixed_capitalization,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\lib\useWorkflowState.ts
+mosquito_by_time_interval.png,.png,underscore,false,false,false,false,lower,29,,C:\ARULAGNES\mosquito_by_time_interval.png
+house_level_comparison.png,.png,underscore,false,false,false,false,lower,26,,C:\ARULAGNES\house_level_comparison.png
+hypothesis_testing_diagram.png,.png,underscore,false,false,false,false,lower,30,,C:\ARULAGNES\hypothesis_testing_diagram.png
+hypothesis_test_summary.png,.png,underscore,false,false,false,false,lower,27,,C:\ARULAGNES\hypothesis_test_summary.png
+mosquito_analysis.py,.py,underscore,false,false,false,false,lower,20,,C:\ARULAGNES\mosquito_analysis.py
+environmental_feature_analysis.png,.png,underscore,false,false,false,false,lower,34,,C:\ARULAGNES\environmental_feature_analysis.png
+feature_correlation_heatmap.png,.png,underscore,false,false,false,false,lower,31,,C:\ARULAGNES\feature_correlation_heatmap.png
+fever_comparison.png,.png,underscore,false,false,false,false,lower,20,,C:\ARULAGNES\fever_comparison.png
+daily_mosquito_trend.png,.png,underscore,false,false,false,false,lower,24,,C:\ARULAGNES\daily_mosquito_trend.png
+pre-merge-commit.sample,.sample,hyphen,false,false,false,false,lower,23,,C:\ARULAGNES\.git\hooks\pre-merge-commit.sample
+pre-push.sample,.sample,hyphen,false,false,false,false,lower,15,,C:\ARULAGNES\.git\hooks\pre-push.sample
+pre-receive.sample,.sample,hyphen,false,false,false,false,lower,18,,C:\ARULAGNES\.git\hooks\pre-receive.sample
+pre-rebase.sample,.sample,hyphen,false,false,false,false,lower,17,,C:\ARULAGNES\.git\hooks\pre-rebase.sample
+push-to-checkout.sample,.sample,hyphen,false,false,false,false,lower,23,,C:\ARULAGNES\.git\hooks\push-to-checkout.sample
+sendemail-validate.sample,.sample,hyphen,false,false,false,false,lower,25,,C:\ARULAGNES\.git\hooks\sendemail-validate.sample
+update.sample,.sample,plain,false,false,false,false,lower,13,,C:\ARULAGNES\.git\hooks\update.sample
+prepare-commit-msg.sample,.sample,hyphen,false,false,false,false,lower,25,,C:\ARULAGNES\.git\hooks\prepare-commit-msg.sample
+1.c,.c,plain,false,false,false,false,no_letters,3,,C:\ARULAGNES\multi act\1.c
+activity5.docx,.docx,plain,false,false,false,false,lower,14,,C:\ARULAGNES\multi act\activity5.docx
+main.c,.c,plain,false,false,false,false,lower,6,,C:\ARULAGNES\Multicore\main.c
+1st.c,.c,plain,false,false,false,false,lower,5,,C:\ARULAGNES\Multicore\1st.c
+multicore.dev,.dev,plain,false,false,false,false,lower,13,,C:\ARULAGNES\Multicore\multicore.dev
+multicore.layout,.layout,plain,false,false,false,false,lower,16,,C:\ARULAGNES\Multicore\multicore.layout
+Multicore_Activities_4_DOCX.zip,.zip,underscore,false,false,false,false,title,31,,C:\ARULAGNES\Multicore\Multicore_Activities_4_DOCX.zip
+Untitled1.c,.c,plain,false,false,false,false,title,11,,C:\ARULAGNES\Multicore\Untitled1.c
+Untitled1.exe,.exe,plain,false,false,false,false,title,13,,C:\ARULAGNES\Multicore\Untitled1.exe
+activity1.docx,.docx,plain,false,false,false,false,lower,14,,C:\ARULAGNES\Multicore\1\activity1.docx
+activity1.docx,.docx,plain,false,false,false,false,lower,14,,C:\ARULAGNES\Multicore\Multicore_Activities\activity1.docx
+activity1_profile.c,.c,underscore,false,false,false,false,lower,19,,C:\ARULAGNES\Multicore\Multicore_Activities\activity1_profile.c
+activity1_profile.exe,.exe,underscore,false,false,false,false,lower,21,,C:\ARULAGNES\Multicore\Multicore_Activities\activity1_profile.exe
+activity2.docx,.docx,plain,false,false,false,false,lower,14,,C:\ARULAGNES\Multicore\Multicore_Activities\activity2.docx
+activity2_directory_cache.c,.c,underscore,false,false,false,false,lower,27,,C:\ARULAGNES\Multicore\Multicore_Activities\activity2_directory_cache.c
+activity2_directory_cache.exe,.exe,underscore,false,false,false,false,lower,29,,C:\ARULAGNES\Multicore\Multicore_Activities\activity2_directory_cache.exe
+activity3 .docx,.docx,space,false,false,false,false,lower,15,,C:\ARULAGNES\Multicore\Multicore_Activities\activity3 .docx
+activity3_rust_channels.rs,.rs,underscore,false,false,false,false,lower,26,,C:\ARULAGNES\Multicore\Multicore_Activities\activity3_rust_channels.rs
+activity4_pthreads.c,.c,underscore,false,false,false,false,lower,20,,C:\ARULAGNES\Multicore\Multicore_Activities\activity4_pthreads.c
+activity4_pthreads.exe,.exe,underscore,false,false,false,false,lower,22,,C:\ARULAGNES\Multicore\Multicore_Activities\activity4_pthreads.exe
+Activity_1_Performance_Analysis.docx,.docx,underscore,false,false,false,false,title,36,,C:\ARULAGNES\Multicore\Multicore_Activities\Activity_1_Performance_Analysis.docx
+Activity_2_Directory_Cache_Coherence.docx,.docx,underscore,false,false,false,false,title,41,,C:\ARULAGNES\Multicore\Multicore_Activities\Activity_2_Directory_Cache_Coherence.docx
+Activity_3_Rust_Threads_Channels.docx,.docx,underscore,false,false,false,false,title,37,,C:\ARULAGNES\Multicore\Multicore_Activities\Activity_3_Rust_Threads_Channels.docx
+Activity_4_Pthreads.docx,.docx,underscore,false,false,false,false,title,24,,C:\ARULAGNES\Multicore\Multicore_Activities\Activity_4_Pthreads.docx
+gmon.out,.out,plain,false,false,false,false,lower,8,,C:\ARULAGNES\Multicore\Multicore_Activities\gmon.out
+README.txt,.txt,plain,false,false,false,false,upper,10,,C:\ARULAGNES\Multicore\Multicore_Activities\README.txt
+activity1_output.png,.png,underscore,false,false,false,false,lower,20,,C:\ARULAGNES\Multicore\Multicore_Activities\screenshots\activity1_output.png
+activity2_output.png,.png,underscore,false,false,false,false,lower,20,,C:\ARULAGNES\Multicore\Multicore_Activities\screenshots\activity2_output.png
+activity3_output.png,.png,underscore,false,false,false,false,lower,20,,C:\ARULAGNES\Multicore\Multicore_Activities\screenshots\activity3_output.png
+activity4_output.png,.png,underscore,false,false,false,false,lower,20,,C:\ARULAGNES\Multicore\Multicore_Activities\screenshots\activity4_output.png
+activity5_mutex_race_fix.c,.c,underscore,false,false,false,false,lower,26,,C:\ARULAGNES\Multicore\Multicore_Activities_5_6_DOCX_and_Code\Multicore_Activities_5_6\activity5_mutex_race_fix.c
+activity5_mutex_race_fix.exe,.exe,underscore,false,false,false,false,lower,28,,C:\ARULAGNES\Multicore\Multicore_Activities_5_6_DOCX_and_Code\Multicore_Activities_5_6\activity5_mutex_race_fix.exe
+activity6_synchronization_code_review.c,.c,underscore,false,false,false,false,lower,39,,C:\ARULAGNES\Multicore\Multicore_Activities_5_6_DOCX_and_Code\Multicore_Activities_5_6\activity6_synchronization_code_review.c
+Activity_5_Debugging_Data_Races.docx,.docx,underscore,false,false,false,false,title,36,,C:\ARULAGNES\Multicore\Multicore_Activities_5_6_DOCX_and_Code\Multicore_Activities_5_6\Activity_5_Debugging_Data_Races.docx
+Activity_6_Multithreaded_Code_Review.docx,.docx,underscore,false,false,false,false,title,41,,C:\ARULAGNES\Multicore\Multicore_Activities_5_6_DOCX_and_Code\Multicore_Activities_5_6\Activity_6_Multithreaded_Code_Review.docx
+README.txt,.txt,plain,false,false,false,false,upper,10,,C:\ARULAGNES\Multicore\Multicore_Activities_5_6_DOCX_and_Code\Multicore_Activities_5_6\README.txt
+activity5_output.png,.png,underscore,false,false,false,false,lower,20,,C:\ARULAGNES\Multicore\Multicore_Activities_5_6_DOCX_and_Code\Multicore_Activities_5_6\screenshots\activity5_output.png
+activity6_output.png,.png,underscore,false,false,false,false,lower,20,,C:\ARULAGNES\Multicore\Multicore_Activities_5_6_DOCX_and_Code\Multicore_Activities_5_6\screenshots\activity6_output.png
+dsol_mosquito_analysis.py,.py,underscore,false,false,false,false,lower,25,,C:\ARULAGNES\New folder\dsol_mosquito_analysis.py
+fever_by_treatment.png,.png,underscore,false,false,false,false,lower,22,,C:\ARULAGNES\New folder\fever_by_treatment.png
+house_level_reduction.png,.png,underscore,false,false,false,false,lower,25,,C:\ARULAGNES\New folder\house_level_reduction.png
+hypothesis_testing_diagram.png,.png,underscore,false,false,false,false,lower,30,,C:\ARULAGNES\New folder\hypothesis_testing_diagram.png
+hypothesis_test_summary.png,.png,underscore,false,false,false,false,lower,27,,C:\ARULAGNES\New folder\hypothesis_test_summary.png
+mosquito_population_by_time.png,.png,underscore,false,false,false,false,lower,31,,C:\ARULAGNES\New folder\mosquito_population_by_time.png
+mosquito_population_by_treatment.png,.png,underscore,false,false,false,false,lower,36,,C:\ARULAGNES\New folder\mosquito_population_by_treatment.png
+Projectcc.dev,.dev,plain,false,false,false,false,title,13,,C:\ARULAGNES\Projectcc.dev
+Projectcc.layout,.layout,plain,false,false,false,false,title,16,,C:\ARULAGNES\Projectcc.layout
+synthetic_mosquito_monitoring.csv,.csv,underscore,false,false,false,false,lower,33,,C:\ARULAGNES\synthetic_mosquito_monitoring.csv
+synthetic_mosquito_monitoring_5040.csv,.csv,underscore,false,false,false,false,lower,38,,C:\ARULAGNES\synthetic_mosquito_monitoring_5040.csv
+applypatch-msg.sample,.sample,hyphen,false,false,false,false,lower,21,,C:\ARULAGNES\.git\hooks\applypatch-msg.sample
+commit-msg.sample,.sample,hyphen,false,false,false,false,lower,17,,C:\ARULAGNES\.git\hooks\commit-msg.sample
+fsmonitor-watchman.sample,.sample,hyphen,false,false,false,false,lower,25,,C:\ARULAGNES\.git\hooks\fsmonitor-watchman.sample
+post-update.sample,.sample,hyphen,false,false,false,false,lower,18,,C:\ARULAGNES\.git\hooks\post-update.sample
+pre-applypatch.sample,.sample,hyphen,false,false,false,false,lower,21,,C:\ARULAGNES\.git\hooks\pre-applypatch.sample
+pre-commit.sample,.sample,hyphen,false,false,false,false,lower,17,,C:\ARULAGNES\.git\hooks\pre-commit.sample
+house_effectiveness.png,.png,underscore,false,false,false,false,lower,23,,C:\ARULAGNES\house_effectiveness.png
+output_preview.txt,.txt,underscore,false,false,false,false,lower,18,,C:\ARULAGNES\project\output_preview.txt
+mosquito_population_by_treatment.png,.png,underscore,false,false,false,false,lower,36,,C:\ARULAGNES\project\mosquito_population_by_treatment.png
+mosquito_population_by_time.png,.png,underscore,false,false,false,false,lower,31,,C:\ARULAGNES\project\mosquito_population_by_time.png
+hypothesis_test_summary.png,.png,underscore,false,false,false,false,lower,27,,C:\ARULAGNES\project\hypothesis_test_summary.png
+hypothesis_testing_diagram.png,.png,underscore,false,false,false,false,lower,30,,C:\ARULAGNES\project\hypothesis_testing_diagram.png
+house_level_reduction.png,.png,underscore,false,false,false,false,lower,25,,C:\ARULAGNES\project\house_level_reduction.png
+fever_by_treatment.png,.png,underscore,false,false,false,false,lower,22,,C:\ARULAGNES\project\fever_by_treatment.png
+dsol_mosquito_analysis.py,.py,underscore,false,false,false,false,lower,25,,C:\ARULAGNES\project\dsol_mosquito_analysis.py
+update.csv,.csv,plain,false,false,false,false,lower,10,,C:\ARULAGNES\New folder (2)\update.csv
+synthetic_mosquito_dsol_chloroform.csv,.csv,underscore,false,false,false,false,lower,38,,C:\ARULAGNES\New folder\synthetic_mosquito_dsol_chloroform.csv
+output_preview.txt,.txt,underscore,false,false,false,false,lower,18,,C:\ARULAGNES\New folder\output_preview.txt
+synthetic_mosquito_dsol_chloroform.csv,.csv,underscore,false,false,false,false,lower,38,,C:\ARULAGNES\project\synthetic_mosquito_dsol_chloroform.csv
+electron-builder.yml,.yml,hyphen,false,false,false,false,lower,20,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\electron-builder.yml
+ELECTRON_WINDOWS_BUILD.md,.md,underscore,false,false,false,false,upper,25,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\ELECTRON_WINDOWS_BUILD.md
+docker-compose.yml,.yml,hyphen,false,false,false,false,lower,18,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\docker-compose.yml
+.env.example,.example,plain,false,false,false,false,lower,12,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.env.example
+commit-msg.sample,.sample,hyphen,false,false,false,false,lower,17,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\hooks\commit-msg.sample
+fsmonitor-watchman.sample,.sample,hyphen,false,false,false,false,lower,25,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\hooks\fsmonitor-watchman.sample
+post-update.sample,.sample,hyphen,false,false,false,false,lower,18,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\hooks\post-update.sample
+pre-applypatch.sample,.sample,hyphen,false,false,false,false,lower,21,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\hooks\pre-applypatch.sample
+pre-commit.sample,.sample,hyphen,false,false,false,false,lower,17,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\hooks\pre-commit.sample
+pre-merge-commit.sample,.sample,hyphen,false,false,false,false,lower,23,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\hooks\pre-merge-commit.sample
+eslint.config.mjs,.mjs,plain,false,false,false,false,lower,17,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\eslint.config.mjs
+drizzle.config.json,.json,plain,false,false,false,false,lower,19,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\drizzle.config.json
+next.config.ts,.ts,plain,false,false,false,false,lower,14,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\next.config.ts
+package-lock.json,.json,hyphen,false,false,false,false,lower,17,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\package-lock.json
+package.json,.json,plain,false,false,false,false,lower,12,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\package.json
+postcss.config.mjs,.mjs,plain,false,false,false,false,lower,18,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\postcss.config.mjs
+README.md,.md,plain,false,false,false,false,upper,9,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\README.md
+tsconfig.json,.json,plain,false,false,false,false,lower,13,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\tsconfig.json
+_check.js,.js,underscore,false,false,false,false,lower,9,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\_check.js
+next-env.d.ts,.ts,hyphen,false,false,false,false,lower,13,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\next-env.d.ts
+pack-9a3289d47a91c6b9e57289d95fc72b980c853c81.rev,.rev,hyphen,false,false,false,false,lower,49,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\objects\pack\pack-9a3289d47a91c6b9e57289d95fc72b980c853c81.rev
+evaluate.py,.py,plain,false,false,false,false,lower,11,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\ai\evaluate.py
+model.py,.py,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\ai\model.py
+infer.py,.py,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\ai\infer.py
+train.py,.py,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\ai\train.py
+COMPETITION_COMPLIANCE_AUDIT.md,.md,underscore,false,false,false,false,upper,31,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\docs\COMPETITION_COMPLIANCE_AUDIT.md
+IMPLEMENTATION_STATUS.md,.md,underscore,false,false,false,false,upper,24,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\docs\IMPLEMENTATION_STATUS.md
+test_model.py,.py,underscore,false,false,false,false,lower,13,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\ai\test_model.py
+TASK_STATUS.md,.md,underscore,false,false,false,false,upper,14,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\docs\TASK_STATUS.md
+0000_closed_otto_octavius.sql,.sql,underscore,false,false,false,false,lower,29,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\drizzle\0000_closed_otto_octavius.sql
+0000_snapshot.json,.json,underscore,false,false,false,false,lower,18,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\drizzle\meta\0000_snapshot.json
+_journal.json,.json,underscore,false,false,false,false,lower,13,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\drizzle\meta\_journal.json
+init-db.js,.js,hyphen,false,false,false,false,lower,10,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\electron\init-db.js
+main.js,.js,plain,false,false,false,false,lower,7,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\electron\main.js
+postgres.js,.js,plain,false,false,false,false,lower,11,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\electron\postgres.js
+KNOWN_ISSUES.md,.md,underscore,false,false,false,false,upper,15,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\docs\KNOWN_ISSUES.md
+preload.js,.js,plain,false,false,false,false,lower,10,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\electron\preload.js
+prepare-standalone.js,.js,hyphen,false,false,false,false,lower,21,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\electron\prepare-standalone.js
+research_report_1788004969309.md,.md,underscore,false,false,false,false,lower,32,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\reports\research_report_1788004969309.md
+research_report_1788004980692.md,.md,underscore,false,false,false,false,lower,32,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\reports\research_report_1788004980692.md
+init_human_baseline.py,.py,underscore,false,false,false,false,lower,22,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\scripts\init_human_baseline.py
+setup-python-runtime.js,.js,hyphen,false,false,false,false,lower,23,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\scripts\setup-python-runtime.js
+pre-push.sample,.sample,hyphen,false,false,false,false,lower,15,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\hooks\pre-push.sample
+pre-rebase.sample,.sample,hyphen,false,false,false,false,lower,17,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\hooks\pre-rebase.sample
+pre-receive.sample,.sample,hyphen,false,false,false,false,lower,18,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\hooks\pre-receive.sample
+prepare-commit-msg.sample,.sample,hyphen,false,false,false,false,lower,25,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\hooks\prepare-commit-msg.sample
+push-to-checkout.sample,.sample,hyphen,false,false,false,false,lower,23,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\hooks\push-to-checkout.sample
+sendemail-validate.sample,.sample,hyphen,false,false,false,false,lower,25,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\hooks\sendemail-validate.sample
+update.sample,.sample,plain,false,false,false,false,lower,13,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\hooks\update.sample
+pack-9a3289d47a91c6b9e57289d95fc72b980c853c81.idx,.idx,hyphen,false,false,false,false,lower,49,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\objects\pack\pack-9a3289d47a91c6b9e57289d95fc72b980c853c81.idx
+pack-9a3289d47a91c6b9e57289d95fc72b980c853c81.pack,.pack,hyphen,false,false,false,false,lower,50,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\objects\pack\pack-9a3289d47a91c6b9e57289d95fc72b980c853c81.pack
+applypatch-msg.sample,.sample,hyphen,false,false,false,false,lower,21,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\.git\hooks\applypatch-msg.sample
+page.tsx,.tsx,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\errors\page.tsx
+page.tsx,.tsx,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\docs\page.tsx
+page.tsx,.tsx,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\competition\page.tsx
+page.tsx,.tsx,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\capture\page.tsx
+page.tsx,.tsx,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\annotation\page.tsx
+page.tsx,.tsx,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\analytics\page.tsx
+page.tsx,.tsx,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\page.tsx
+layout.tsx,.tsx,plain,false,false,false,false,lower,10,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\layout.tsx
+layout.tsx,.tsx,plain,false,false,false,false,lower,10,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\layout.tsx
+globals.css,.css,plain,false,false,false,false,lower,11,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\globals.css
+page.tsx,.tsx,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\evaluation\page.tsx
+page.tsx,.tsx,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\experiments\page.tsx
+page.tsx,.tsx,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\models\page.tsx
+page.tsx,.tsx,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\quality\page.tsx
+page.tsx,.tsx,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\inference\page.tsx
+page.tsx,.tsx,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\kaggle\page.tsx
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\experiments\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\health\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\images\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\infer\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\inference\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\kaggle\export\route.ts
+page.tsx,.tsx,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\reports\page.tsx
+page.tsx,.tsx,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\system\page.tsx
+page.tsx,.tsx,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\(platform)\training\page.tsx
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\analytics\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\annotations\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\baseline\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\classes\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\duplicates\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\evaluate\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\evaluation\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\reports\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\quality\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\models\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\metrics\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\kaggle\verify\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\kaggle\validate\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\kaggle\status\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\kaggle\publish\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\kaggle\notebook\publish\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\kaggle\notebook\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\workflow-state\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\serve\[datasetId]\[filename]\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\training\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\upload\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\train\route.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\split\route.ts
+hash.ts,.ts,plain,false,false,false,false,lower,7,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\lib\hash.ts
+dataset.ts,.ts,plain,false,false,false,false,lower,10,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\lib\dataset.ts
+api.ts,.ts,plain,false,false,false,false,lower,6,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\lib\api.ts
+schema.ts,.ts,plain,false,false,false,false,lower,9,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\db\schema.ts
+index.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\db\index.ts
+index.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\components\workflow\index.ts
+route.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\app\api\versions\route.ts
+hooks.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\lib\hooks.ts
+Research_Design_Unit 2.pptx,.pptx,underscore+space,false,false,false,false,title,27,,C:\ARULAGNES\RPW\Research_Design_Unit 2.pptx
+Part C Two Problems.pptx,.pptx,space,false,false,false,false,title,24,,C:\ARULAGNES\RPW\Part C Two Problems.pptx
+kaggle.ts,.ts,plain,false,false,false,false,lower,9,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\lib\kaggle.ts
+paths.ts,.ts,plain,false,false,false,false,lower,8,,C:\ARULAGNES\project\Enterprise-Computer-Vision-Platform\src\lib\paths.ts
+RMIPR QB.pdf,.pdf,space,false,false,false,false,upper,12,,C:\ARULAGNES\RPW\RMIPR QB.pdf
+Research_Methodologies_Pooja_Items.pptx,.pptx,underscore,false,false,false,false,title,39,,C:\ARULAGNES\RPW\Research_Methodologies_Pooja_Items.pptx
+Unit_III_Data_Collection_Processing_Analysis.pptx,.pptx,underscore,false,false,false,false,title,49,,C:\ARULAGNES\RPW\Unit_III_Data_Collection_Processing_Analysis.pptx
+Unit_II_Experimental_Designs_Refined.pptx,.pptx,underscore,false,false,false,false,title,41,,C:\ARULAGNES\RPW\Unit_II_Experimental_Designs_Refined.pptx
